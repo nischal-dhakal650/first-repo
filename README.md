@@ -1,4 +1,4 @@
 # first-repo
-This is my first repo.
+This is my first repo. I want to modify this repo.
 <br>
-Author - Nischal Dhakal
+Author - Nischal Dhakal 10 
